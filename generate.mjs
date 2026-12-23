@@ -109,13 +109,12 @@ const sprite = (name, x, y, dur = 0.72, frames = 8) => {
 const MW = 372, MH = Math.round((372 * 900) / 843), N = 31;
 let strips = '';
 for (let i = 0; i < N; i++) { const x = (i * MW) / N; strips += `<g class="strip" style="animation-delay:${f1(i * 0.07)}s"><svg x="${f1(x)}" y="-20" width="${f1(MW / N + 0.4)}" height="${MH + 40}" viewBox="${f1(x)} -20 ${f1(MW / N + 0.4)} ${MH + 40}"><use href="#mask"/></svg></g>`; }
-slice('hero.svg', 0, Y.hero, W, Y.links, 'Dylan Yu. I study AI in Edinburgh. I built a music player, a blog engine and a chatbot.',
+slice('hero.svg', 0, Y.hero, W, Y.links, 'Dylan Yu. I study AI in Edinburgh.',
   `<circle cx="862" cy="92" r="44" fill="#e9f0ff"/><circle cx="848" cy="82" r="8" fill="#cbd8f2"/><circle cx="876" cy="106" r="11" fill="#cbd8f2"/>
 ${cloud(700, 60, 1.3, 38, 10, 0.95)}${cloud(330, 10, 1, 52, 30, 0.7)}${cloud(20, 30, 1.5, 60, 5, 0.6)}
 <defs><image id="mask" href="${img('mask.webp')}" width="${MW}" height="${MH}"/></defs><g transform="translate(572 82)">${strips}</g>
-${text(56, 246, 104, 'Dylan Yu', { d: 1 })}
-${lines(60, 304, 27, ['I built a music player, a blog engine', 'and a chatbot that tries to be a friend.'], { fill: C.soft })}
-${text(60, 398, 22, 'Studying AI in Edinburgh, where it rains like this.', { fill: C.dim })}
+${text(56, 272, 104, 'Dylan Yu', { d: 1 })}
+${text(61, 332, 30, 'I study AI in Edinburgh', { fill: C.soft })}
 ${sprite('yui', 150, 541, 0.6, 6)}`);
 
 // 2. Links ---------------------------------------------------------------------
